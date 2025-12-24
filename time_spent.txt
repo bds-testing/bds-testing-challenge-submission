@@ -1,0 +1,5 @@
+Test #1: 2.5 hours
+Test #2: 1.0 hour
+Test #3: 2.0 hours
+Documentation & cleanup: 0.5 hour
+Total: 6.0 hours

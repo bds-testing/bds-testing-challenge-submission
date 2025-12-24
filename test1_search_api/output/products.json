@@ -1,0 +1,72 @@
+[
+  {
+    "identifier": "ASCA_SZF_1B_M03_20250204035700Z_20250204053859Z_N_O_20250204053902Z",
+    "platformShortName": null,
+    "instrumentShortName": null,
+    "orbitNumber": null,
+    "productType": null
+  },
+  {
+    "identifier": "ASCA_SZF_1B_M01_20250204030000Z_20250204044159Z_N_O_20250204035237Z",
+    "platformShortName": null,
+    "instrumentShortName": null,
+    "orbitNumber": null,
+    "productType": null
+  },
+  {
+    "identifier": "ASCA_SZF_1B_M03_20250204021200Z_20250204035659Z_N_O_20250204035511Z",
+    "platformShortName": null,
+    "instrumentShortName": null,
+    "orbitNumber": null,
+    "productType": null
+  },
+  {
+    "identifier": "ASCA_SZF_1B_M01_20250204011800Z_20250204025959Z_N_O_20250204020852Z",
+    "platformShortName": null,
+    "instrumentShortName": null,
+    "orbitNumber": null,
+    "productType": null
+  },
+  {
+    "identifier": "ASCA_SZF_1B_M03_20250204003000Z_20250204021159Z_N_O_20250204021247Z",
+    "platformShortName": null,
+    "instrumentShortName": null,
+    "orbitNumber": null,
+    "productType": null
+  },
+  {
+    "identifier": "ASCA_SZF_1B_M01_20250203233300Z_20250204011759Z_N_O_20250204002545Z",
+    "platformShortName": null,
+    "instrumentShortName": null,
+    "orbitNumber": null,
+    "productType": null
+  },
+  {
+    "identifier": "ASCA_SZF_1B_M03_20250203224800Z_20250204002959Z_N_O_20250204003024Z",
+    "platformShortName": null,
+    "instrumentShortName": null,
+    "orbitNumber": null,
+    "productType": null
+  },
+  {
+    "identifier": "ASCA_SZF_1B_M01_20250203215100Z_20250203233259Z_N_O_20250203224403Z",
+    "platformShortName": null,
+    "instrumentShortName": null,
+    "orbitNumber": null,
+    "productType": null
+  },
+  {
+    "identifier": "ASCA_SZF_1B_M03_20250203210600Z_20250203224759Z_N_O_20250203224741Z",
+    "platformShortName": null,
+    "instrumentShortName": null,
+    "orbitNumber": null,
+    "productType": null
+  },
+  {
+    "identifier": "ASCA_SZF_1B_M01_20250203200900Z_20250203215059Z_N_O_20250203210225Z",
+    "platformShortName": null,
+    "instrumentShortName": null,
+    "orbitNumber": null,
+    "productType": null
+  }
+]
